@@ -1,36 +1,28 @@
+# 🎨 TaskFlow Frontend
+
+The frontend of **TaskFlow**, a modern full-stack task management platform.  
+Built with **React** and **Tailwind CSS**, this application delivers a clean, responsive, and SaaS-style user experience.
 
 ---
 
-## 📁 3️⃣ FRONTEND README.md  
-📍 **`task-manager-api/TASK-API-FRONTEND/README.md`**
-
-```md
-# TaskFlow Frontend – React Application
-
-This folder contains the frontend of TaskFlow.  
-It is built with React and Tailwind CSS and provides a modern SaaS-style interface.
-
----
-
-## 🎨 Features
-- Clean and modern UI
+## ✨ Features
+- Modern and minimal UI design
 - JWT-based authentication flow
-- Kanban-style task board
-- Responsive design
-- Smooth user experience
+- Kanban-style task management (Todo / In Progress / Done)
+- Responsive layout for all screen sizes
+- Smooth navigation and state handling
 
 ---
 
 ## 🛠 Tech Stack
-- React.js
-- Tailwind CSS
-- JavaScript
-- Fetch API
+- **React.js**
+- **Tailwind CSS**
+- **JavaScript (ES6+)**
+- **Fetch API**
 
 ---
 
-## 📂 Folder Structure
-
+## 📂 Project Structure
 
 ---
 
